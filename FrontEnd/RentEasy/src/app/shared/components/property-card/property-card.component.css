@@ -1,0 +1,17 @@
+/* Property Card - Bootstrap Enhanced */
+:host {
+  display: block;
+}
+
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12) !important;
+}
+
+.object-fit-cover {
+  object-fit: cover;
+}
