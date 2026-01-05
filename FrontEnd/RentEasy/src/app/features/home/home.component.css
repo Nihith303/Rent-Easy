@@ -1,0 +1,30 @@
+/* Home Component - Bootstrap Enhanced */
+.hero {
+  background: var(--gradient-hero);
+  min-height: 80vh;
+}
+
+.min-vh-75 {
+  min-height: 75vh;
+}
+
+.floating-card {
+  animation: float 3s ease-in-out infinite;
+}
+
+.floating-card:nth-child(2) {
+  animation-delay: 1s;
+}
+
+.floating-card:nth-child(3) {
+  animation-delay: 2s;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.bg-gradient-primary {
+  background: var(--gradient-hero) !important;
+}
